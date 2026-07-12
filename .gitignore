@@ -1,0 +1,70 @@
+# macOS / editor files
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / Hexo dependencies and caches
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Hexo generated files
+public/
+.deploy_git/
+.hexo/
+db.json
+
+# Nested theme repository metadata
+themes/*/.git/
+
+# C / C++ build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app/
+*.dSYM/
+
+# Test and coverage artifacts
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
